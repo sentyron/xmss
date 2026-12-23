@@ -1,5 +1,5 @@
 <!--
-    SPDX-FileCopyrightText: 2023 Fox Crypto B.V.
+    SPDX-FileCopyrightText: 2023-2026 Sentyron B.V. (formerly known as Fox Crypto B.V.)
     SPDX-License-Identifier: CC-BY-4.0
 -->
 
@@ -8,15 +8,15 @@
 eXtended Merkle Signature Scheme is a post-quantum safe signature algorithm
 ([RFC](https://datatracker.ietf.org/doc/html/rfc8391)).
 
-![XMSS C Library License](https://img.shields.io/github/license/FoxCryptoNL/xmss-library?style=plastic)
-[![XMSS C Library Release](https://img.shields.io/github/v/release/FoxCryptoNL/xmss-library?style=plastic)](https://github.com/FoxCryptoNL/xmss-library/releases)
+![XMSS C Library License](https://img.shields.io/github/license/sentyron/xmss-library?style=plastic)
+[![XMSS C Library Release](https://img.shields.io/github/v/release/sentyron/xmss-library?style=plastic)](https://github.com/sentyron/xmss-library/releases)
 
 ## XMSS C Library
 
-This project contains a pure C99 implementation of the XMSS algorithm, developed by [Fox Crypto](https://foxcrypto.com).
+This project contains a pure C99 implementation of the XMSS algorithm, developed by [Sentyron](https://sentyron.com).
 
 The XMSS C library is production ready and is being maintained on premise to support evaluation at the highest possible
-levels (e.g. Common Criteria). Please contact [Fox Crypto](https://foxcrypto.com) for details on how we can help getting
+levels (e.g. Common Criteria). Please contact [Sentyron](https://sentyron.com) for details on how we can help getting
 your product certified.
 
 The library was developed under the Dutch "National Crypto Strategy" (NCS), aiming to speed up the development of first
@@ -55,5 +55,5 @@ and a public key. It is optimized for resource-constrained hardware, including m
 The XMSS C library is split over several repositories. This allows users to monitor the source code repository for
 changes without having to deal with the more frequent updates to the documentation.
 
-- Source code: [https://github.com/FoxCryptoNL/xmss-library](https://github.com/FoxCryptoNL/xmss-library)
-- Documentation: [https://github.com/FoxCryptoNL/xmss-documentation](https://github.com/FoxCryptoNL/xmss-documentation)
+- Source code: [https://github.com/sentyron/xmss-library](https://github.com/sentyron/xmss-library)
+- Documentation: [https://github.com/sentyron/xmss-documentation](https://github.com/sentyron/xmss-documentation)
